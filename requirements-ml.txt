@@ -1,0 +1,5 @@
+mlflow
+streamlit
+requests
+scikit-learn
+joblib
